@@ -3,8 +3,8 @@ class Cwcli < Formula
 
   desc "CLI for managing local Frappe/ERPNext Docker instances"
   homepage "https://github.com/karotkriss/caffeinated-whale-cli"
-  url "https://files.pythonhosted.org/packages/94/ca/1e3926a24604cbca6853e5f2d09fb089649e19b235cea698634cc083666c/caffeinated_whale_cli-3.9.0.tar.gz"
-  sha256 "ba24d160d5e6b7d6f5bfcdfcf6d036518d76bfbb2481d78adef688f383ee733b"
+  url "https://files.pythonhosted.org/packages/51/96/fdfe658fcec849d7f6fd8f926112cbd118b9d09473de3b98afb875a1a9e0/caffeinated_whale_cli-3.10.0.tar.gz"
+  sha256 "d94b88f530f19f6bc3424425f92e07564c93b0e705d97303d128aab358f43290"
   license "MIT"
 
   depends_on "python@3.14"
